@@ -1,0 +1,31 @@
+from .engine import (
+    DocFence,
+    Verdict,
+    RevealResult,
+    wrap_untrusted,
+    action_gate,
+    check_canary,
+    new_canary_token,
+    normalize_text,
+    reveal_text,
+    extract_pdf_spans,
+    RULES_V1_NAIVE,
+    RULES_V2,
+    ACTION_GATE_TOOLS,
+)
+
+__all__ = [
+    "DocFence",
+    "Verdict",
+    "RevealResult",
+    "wrap_untrusted",
+    "action_gate",
+    "check_canary",
+    "new_canary_token",
+    "normalize_text",
+    "reveal_text",
+    "extract_pdf_spans",
+    "RULES_V1_NAIVE",
+    "RULES_V2",
+    "ACTION_GATE_TOOLS",
+]
