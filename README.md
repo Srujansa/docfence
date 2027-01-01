@@ -1,6 +1,7 @@
 # DocFence — Indirect Prompt Injection Firewall for RAG
 
-> OpenVerse '26 — Round 3 Final Demo · **Team CodeVerse** · Srujan Mohankumar Nyamagoud (IIT Kharagpur)
+> OpenVerse '26 — Round 3 Final Demo · **Team CodeVerse** · Srujan Mohankumar Nyamagoud (IIT Kharagpur)  
+> **Live Browser Demo (GitHub Pages):** https://srujansa.github.io/docfence/
 
 **DocFence** sits between your retriever and your language model. It reveals hidden text in documents, scans in layers, strips only the malicious hidden span while preserving the clean policy text, wraps surviving chunks as untrusted data, gates risky actions after retrieval, and measures what still gets through.
 
